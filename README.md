@@ -15,7 +15,8 @@ A Telegram file downloader for Android. Downloads media and files from Telegram 
 - **Multiple accounts**: save up to three Telegram accounts and switch between them from Settings → Account. Accounts whose session was ended from another device are removed automatically
 - **Custom save location**: choose exactly where your downloads go, whether that's internal storage or an SD card, and override it per download when you need to
 - **Storage usage preview**: see how much space a download will actually use, and how much you'll have left, before it starts
-- **Download history**: keep track of everything you've downloaded
+- **Download history**: keep track of everything you've downloaded, with a Properties sheet and a preview for each file. For videos, the preview uses the poster the sender chose, and you can save the thumbnail at full size
+- **Profile QR code**: share your Telegram profile as a QR card with a colour of your choice and animated reaction emoji
 - **Built-in updates**: check for new versions and install them from inside the app
 
 ## Download
@@ -47,3 +48,11 @@ Update files are saved to `Download/FlashGram/Updates/` (or the same location as
 ## Support
 
 Found a bug or have a suggestion? Open an issue on this repository.
+
+## License
+
+FlashGram is proprietary software. The terms that apply to FlashGram builds are in [EULA.md](EULA.md), and the same text is in the app under Settings → About → Licenses.
+
+FlashGram is an independent app. It is not made, endorsed, or sponsored by Telegram.
+
+The open-source software FlashGram uses, with its licences, is listed in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
